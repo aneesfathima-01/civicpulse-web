@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+build/
+dist/
+coverage/
+
+# Python
+*.pyc
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Environment
+.env*
+!.env.example
+
+# System
+.DS_Store
+*.log
+pnpm-lock.yaml
